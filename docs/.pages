@@ -4,5 +4,6 @@ nav:
   - release_notes.md
   - operations
   - virtual_machines
+  - storage
   - web_console.md
   - appendix
